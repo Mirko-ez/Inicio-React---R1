@@ -1,0 +1,47 @@
+.lista-tareas-wrapper {
+  max-width: 400px;
+  margin: 0 auto;
+}
+
+.input-container {
+  margin-bottom: 15px;
+}
+
+.input-nueva-tarea {
+  padding: 8px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  margin-right: 10px;
+  width: 70%;
+  max-width: 250px;
+}
+
+.boton-agregar {
+  padding: 8px 12px;
+  border-radius: 6px;
+  background-color: #007bff;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+.boton-agregar:hover {
+  background-color: #0056b3;
+}
+
+.lista-tareas {
+  list-style: none;
+  padding: 0;
+}
+
+.item-tarea {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 8px;
+}
+
+.checkbox-tarea {
+  width: 18px;
+  height: 18px;
+}
